@@ -1,0 +1,38 @@
+{
+  "contact": {
+    "name": "Bob's Hoagy Steaks",
+    "phone": "(510) 881-1558",
+    "address": "29623 Mission Blvd, Hayward, CA 94544",
+    "hours": [
+      "Mon–Sat: 11:00 AM – 8:00 PM (Teriyaki & Steak entrées served until 8 PM)",
+      "Sun: Closed"
+    ]
+  },
+  "sections": [
+    {
+      "title": "Steak Sandwiches",
+      "note": "Small / Regular",
+      "items": [
+        ["Cheese Steak", "10.65 / 12.45"],
+        ["Hoagy Steak", "10.85 / 12.75"],
+        ["Mushroom Cheese Steak", "11.55 / 13.45"],
+        ["Bell Pepper Cheese Steak", "11.55 / 13.45"],
+        ["Mexicana Hoagy Steak", "11.55 / 13.45"],
+        ["BBQ Cheese Steak", "11.15 / 12.95"]
+      ]
+    },
+    {
+      "title": "Deli Sandwiches (Hot or Cold)",
+      "note": "Includes mayo, grilled onions, lettuce, tomatoes, American & Swiss cheese, pickle, toasted French roll, side of fries.",
+      "items": [
+        ["Ham", "12.45"],
+        ["Turkey", "12.75"],
+        ["Roast Beef", "12.75"],
+        ["Combo (Ham, Turkey, Roast Beef)", "13.45"],
+        ["Pastrami", "13.45"],
+        ["Tuna (cold only)", "14.45"]
+      ]
+    }
+    // (continue with other sections from earlier)
+  ]
+}
