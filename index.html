@@ -1,63 +1,66 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bob's Hoagy Steaks – Hayward, CA</title>
-  <meta name="description" content="Local favorite for cheesesteaks, deli sandwiches, teriyaki & seafood in Hayward. Call to order or swing by for fries & a pickle on the side.">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bob's Hoagy Steaks - Hayward, CA</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <script defer src="chatbot.js"></script>
 </head>
 <body>
-  <nav class="nav">
-    <div class="container nav-inner">
-      <img src="assets/logo.svg" alt="Bob's Hoagy Steaks logo">
-      <div class="nav-links">
-        <a href="#menu">Menu</a>
-        <a href="#gallery">Photos</a>
-        <a href="#visit">Visit</a>
-        <a class="badge" id="phone" href="tel:5108811558">(510) 881-1558</a>
-      </div>
-    </div>
-  </nav>
 
-  <header class="container hero">
-    <div>
-      <h1>Bob's Hoagy Steaks</h1>
-      <p>Cheesesteaks, deli sandwiches, teriyaki plates & seafood — served with fries and a pickle.</p>
-      <div class="cta">
-        <a id="phoneLink" class="btn">Call to Order</a>
-        <a href="#menu" class="btn alt">See Menu</a>
-      </div>
-      <ul id="hours" class="note"></ul>
-    </div>
-    <div class="card section">
-      <h2 id="visit">Visit Us</h2>
-      <p id="address"></p>
-      <p><a id="map" target="_blank" href="https://maps.google.com/?q=29623%20Mission%20Blvd%2C%20Hayward%2C%20CA%2094544">Get Directions</a></p>
-    </div>
-  </header>
+<header>
+    <h1>Bob's Hoagy Steaks</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="#faq">Frequently Asked</a>
+        <a href="https://www.instagram.com/bobs.hoagysteaks" target="_blank">Instagram</a>
+    </nav>
+</header>
 
-  <main class="container">
-    <h2 id="menu" style="margin:0 0 12px 0;">Menu</h2>
-    <div id="menu-root" class="grid"></div>
+<!-- Slideshow -->
+<div class="slideshow-container">
+    <div class="slide fade">
+        <img src="https://via.placeholder.com/1200x500?text=Delicious+Cheesesteak" alt="Food 1">
+    </div>
+    <div class="slide fade">
+        <img src="https://via.placeholder.com/1200x500?text=Teriyaki+Beef" alt="Food 2">
+    </div>
+    <div class="slide fade">
+        <img src="https://via.placeholder.com/1200x500?text=Seafood+Platter" alt="Food 3">
+    </div>
+</div>
 
-    <section id="gallery" class="card section" style="margin-top:18px;">
-      <h2>Photos</h2>
-      <div class="gallery">
-        <img src="assets/menu-1.jpg" alt="Menu photo 1">
-        <img src="assets/menu-2.jpg" alt="Menu photo 2">
-        <img src="assets/menu-3.jpg" alt="Menu photo 3">
-      </div>
-    </section>
-  </main>
+<!-- Instagram -->
+<section class="instagram-section">
+    <a href="https://www.instagram.com/bobs.hoagysteaks" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" class="instagram-logo" alt="Instagram">
+    </a>
+    <p>Follow us on Instagram: <a href="https://www.instagram.com/bobs.hoagysteaks" target="_blank">@bobs.hoagysteaks</a></p>
+</section>
 
-  <footer class="footer">
-    <div class="container">
-      <div>© 2025 Bob's Hoagy Steaks • Hayward, California</div>
-      <div class="note">Menu and prices are based on in-store boards and may change.</div>
-    </div>
-  </footer>
+<!-- FAQ -->
+<section id="faq" class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+    <p><strong>Q:</strong> What's the difference between the Cheesesteak and the Hoagy Steak?<br>
+       <strong>A:</strong> Cheesesteak will come with mayonnaise, cheese, and grilled onions while the Hoagy Steak comes with all of that along with lettuce and tomato.</p>
+    <p><strong>Q:</strong> What's the difference between the mini and the regular size?<br>
+       <strong>A:</strong> Our mini will be around 3-4 inches and our regular will be around 6-7 inches long.</p>
+</section>
 
-  <script src="script.js"></script>
+<footer>
+    <p>29623 Mission Blvd, Hayward, CA 94544 | Phone: (510) 881-1558</p>
+    <p>Mon–Fri: 11:00 am – 9:00 pm | Sat: 11:00 am – 9:00 pm | Closed Sunday</p>
+</footer>
+
+<!-- Chatbot -->
+<div id="chatbot-container">
+    <div id="chatbot-header">💬 Chat with us</div>
+    <div id="chatbot-messages"></div>
+    <input type="text" id="chatbot-input" placeholder="Type your question...">
+</div>
+
 </body>
 </html>
